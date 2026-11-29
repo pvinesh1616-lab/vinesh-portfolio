@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pvinesh1616-lab.github.io/vinesh-portfolio/sitemap.xml
